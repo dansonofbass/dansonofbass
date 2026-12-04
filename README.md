@@ -2,6 +2,18 @@
 <h2 align="center">Daniel Farahbakhshy</h2>
 
 <p align="center">
+  <a href="https://thevel0per.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=16A34A&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=45&amp;lines=Frontend+Engineering;Backend+Engineering;AI+Engineering;FinTech+%26+Software+Architecture" alt="Frontend Engineering · Backend Engineering · AI Engineering · FinTech" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://thevel0per.dev"><img src="https://img.shields.io/badge/PORTFOLIO-THEVEL0PER.DEV-161b22?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio" /></a>
+</p>
+
+<p align="center"><a href="https://thevel0per.dev">thevel0per.dev</a></p>
+
+<p align="center">
   <a href="mailto:danielfarahbakhshy@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
