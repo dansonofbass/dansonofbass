@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="THEVEL0PER — software engineering, AI and FinTech" width="100%" />
+</p>
 
 <h2 align="center">Daniel Farahbakhshy</h2>
 
@@ -10,8 +13,6 @@
 <p align="center">
   <a href="https://thevel0per.dev"><img src="https://img.shields.io/badge/PORTFOLIO-THEVEL0PER.DEV-161b22?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio" /></a>
 </p>
-
-<p align="center"><a href="https://thevel0per.dev">thevel0per.dev</a></p>
 
 <p align="center">
   <a href="mailto:danielfarahbakhshy@gmail.com">
@@ -45,13 +46,25 @@ I'm particularly interested in how **software architecture, data, and AI** can c
 
 **Full-Stack Applications**
 
+<p align="center">
+  <img src="./assets/frontend-flow.svg" alt="Animated full-stack application architecture" width="100%" />
+</p>
+
 Modern web applications using React, Next.js, TypeScript, Node.js, Python, and PHP, with responsive interfaces, reusable components, and well-structured backend services.
 
 **Backend & API Development**
 
+<p align="center">
+  <img src="./assets/backend-flow.svg" alt="Animated backend request lifecycle" width="100%" />
+</p>
+
 REST APIs, authentication and authorization, business logic, third-party integrations, database operations, and asynchronous workflows using technologies such as FastAPI, Express, and Laravel.
 
 **AI-Powered Products**
+
+<p align="center">
+  <img src="./assets/ai-flow.svg" alt="Animated retrieval augmented generation pipeline" width="100%" />
+</p>
 
 Applications involving Large Language Models, Retrieval-Augmented Generation (RAG), semantic search, intelligent chatbots, recommendation systems, and AI API integrations.
 
@@ -87,3 +100,7 @@ I value focused changes, reproducible bugs, meaningful regression tests, and con
 - System design and API reliability
 - AI agents, RAG, and intelligent automation
 - Cloud infrastructure, containerization, and deployment
+
+<p align="center">
+  <img src="./assets/profile-footer.svg" alt="Build, test, ship, repeat" width="100%" />
+</p>
