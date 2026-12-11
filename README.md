@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" alt="THEVEL0PER — software engineering, AI and FinTech" width="100%" />
+  <img src="./assets/profile-header.svg" alt="THEVEL0PER — Software Engineering, AI, FinTech, Blockchain & Web3" width="100%" />
 </p>
 
 <h2 align="center">Daniel Farahbakhshy</h2>
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,fastapi,php,laravel,express,vue,redux,tailwind,postgres,mysql,mongodb,redis,docker,aws,git,github,linux,pytorch,jest&perline=13" alt="Technology Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,fastapi,php,laravel,express,vue,redux,tailwind,postgres,mysql,mongodb,redis,docker,aws,git,github,linux,pytorch,jest,solidity,ipfs&perline=14" alt="Technology Stack" />
 </p>
 
 ---
