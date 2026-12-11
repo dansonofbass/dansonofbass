@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://thevel0per.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=16A34A&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=45&amp;lines=Frontend+Engineering;Backend+Engineering;AI+Engineering;FinTech+%26+Software+Architecture" alt="Frontend Engineering · Backend Engineering · AI Engineering · FinTech" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=16A34A&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=45&amp;lines=Frontend+Engineering;Backend+Engineering;AI+Engineering;FinTech+%26+Software+Architecture;Blockchain+%26+Web3" alt="Frontend · Backend · AI · FinTech · Blockchain & Web3" />
   </a>
 </p>
 
@@ -34,13 +34,13 @@
 
 ### About Me
 
-I'm a **Full-Stack Software Developer** with a strong interest in **Backend Engineering, Financial Technology, and AI-powered applications**.
+I'm a **Full-Stack Software Developer** with a strong interest in **Backend Engineering, Financial Technology, AI, Blockchain, and Web3 technologies**.
 
 I enjoy building software that solves real problems, from interactive web applications and business management systems to financial platforms, intelligent assistants, and API-driven services.
 
 My experience spans both frontend and backend development, with a focus on creating reliable, maintainable, and user-friendly applications. I work across the entire development lifecycle, from understanding requirements and designing the architecture to implementation, testing, integration, and deployment.
 
-I'm particularly interested in how **software architecture, data, and AI** can come together to create practical products.
+I'm particularly interested in how **software architecture, data, AI, and decentralized technologies** can come together to create practical, reliable, and innovative products.
 
 ### What I Build
 
@@ -71,6 +71,10 @@ Applications involving Large Language Models, Retrieval-Augmented Generation (RA
 **FinTech & Financial Systems**
 
 Financial applications, expense-sharing tools, payment workflows, transaction processing, and integrations where correctness, consistency, and reliable error handling matter.
+
+**Blockchain & Decentralized Systems**
+
+Exploring Bitcoin, blockchain protocols, and Web3 technologies, with a focus on decentralized architectures, cryptography, wallet systems, transaction processing, and protocol-level development.
 
 **Business Platforms & Automation**
 
